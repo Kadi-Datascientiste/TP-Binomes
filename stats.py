@@ -2,6 +2,7 @@
 # TP 1 : PYTHON DATA SCIENCE
 # Analyse statistique des notes des étudiants
 # Collaborateur A : Calculs statistiques
+# Projet : TP-Binomes
 # ============================================================
 
 import statistics
@@ -57,24 +58,26 @@ def calculer_statistiques(notes):
 # ------------------------------------------------------------
 
 def afficher_statistiques(notes, resultats):
-    """Affiche les statistiques de manière structurée."""
+    """Affiche les résultats statistiques de manière professionnelle."""
 
-    print("\n" + "=" * 50)
+    print("\n" + "=" * 55)
     print("       ANALYSE STATISTIQUE DES NOTES")
-    print("=" * 50)
+    print("=" * 55)
 
-    print(f"\nNombre d'étudiants : {len(notes)}")
-    print(f"Notes enregistrées : {notes}")
+    print(f"\n📚 Nombre d'étudiants : {len(notes)}")
+    print(f"📝 Notes analysées   : {notes}")
 
-    print("\n" + "-" * 50)
-    print("              RÉSULTATS")
-    print("-" * 50)
+    print("\n" + "-" * 55)
+    print("              RÉSULTATS STATISTIQUES")
+    print("-" * 55)
 
-    print(f"Moyenne des notes : {resultats['moyenne']:.2f}/20")
-    print(f"Note minimale     : {resultats['minimum']}/20")
-    print(f"Note maximale     : {resultats['maximum']}/20")
+    print(f"📊 Moyenne des notes : {resultats['moyenne']:.2f}/20")
+    print(f"📉 Note minimale     : {resultats['minimum']}/20")
+    print(f"📈 Note maximale     : {resultats['maximum']}/20")
 
-    print("=" * 50)
+    print("=" * 55)
+    print("       Analyse statistique terminée !")
+    print("=" * 55 + "\n")
 
 
 # ------------------------------------------------------------
