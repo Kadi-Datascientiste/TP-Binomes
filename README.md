@@ -50,7 +50,9 @@ TP-Binomes/
 │
 ├── stats.py          # Calculs statistiques
 ├── graphique.py      # Visualisation des notes
-├── notes.png         # Graphique généré
+├── courbe.png        # Graphique généré
+├── barres.png        # Graphique généré
+├── histogramme.png   # Graphique généré
 └── README.md         # Documentation du projet
 ```
 
@@ -97,17 +99,14 @@ python -m pip install matplotlib
 python stats.py
 ```
 
-**5. Générer le graphique**
+**5. Générer les graphiques**
 
 ```bash
 python graphique.py
 ```
 
-Le graphique est enregistré dans le fichier `notes.png`.
+Les graphique sont enregistrés dans `courbe,barres,histogramme.png`.
 
-### Visualisation graphique
-
-![Diagramme des notes](notes.png)
 
 ### Collaboration GitHub
 
