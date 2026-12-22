@@ -35,4 +35,12 @@ plt.tight_layout()
 plt.savefig("courbe.png")
 plt.close()
 
-
+# 3. Histogramme de distribution
+plt.figure(figsize=(8, 4))
+plt.hist(notes, bins=5, color="seagreen", edgecolor="black")
+plt.title("Histogramme")
+plt.xlabel("Classe")
+plt.ylabel("Fréquence")
+plt.tight_layout()
+plt.savefig("histogramme.png")
+plt.close()
